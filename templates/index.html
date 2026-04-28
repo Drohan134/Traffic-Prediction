@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traffic Route Optimizer 🚗</title>
+</head>
+
+<body style="text-align:center; font-family:Arial;">
+
+    <h1>🚦 Smart Traffic Route Optimizer</h1>
+
+    <form action="/predict" method="post">
+
+        <input type="text" name="source" placeholder="From (e.g. baner)" required><br><br>
+
+        <input type="text" name="destination" placeholder="To (e.g. hinjewadi)" required><br><br>
+
+        <input type="number" name="hour" placeholder="Hour (0-23)" required><br><br>
+
+        <input type="number" name="day" placeholder="Day (0=Mon ... 6=Sun)" required><br><br>
+
+        <button type="submit">Find Best Route 🚀</button>
+
+    </form>
+
+    <h2>{{ prediction_text }}</h2>
+
+</body>
+</html>
