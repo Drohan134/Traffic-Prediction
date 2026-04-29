@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Travel Predictor</title>
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="main">
+
+    <!-- LEFT PANEL -->
+    <div class="sidebar">
+        <h2>🚀 Smart Travel</h2>
+
+        <input type="text" id="from" placeholder="From (e.g. Phoenix Mall)">
+        <input type="text" id="to" placeholder="To (e.g. Warje)">
+
+        <select id="day">
+            <option>Monday</option>
+            <option>Tuesday</option>
+            <option>Wednesday</option>
+            <option>Thursday</option>
+            <option>Friday</option>
+            <option>Saturday</option>
+            <option>Sunday</option>
+        </select>
+
+        <input type="number" id="hour" placeholder="Hour (0-23)">
+
+        <select id="vehicle">
+            <option>Car</option>
+            <option>Bike</option>
+            <option>Auto</option>
+            <option>Bus</option>
+            <option>Truck</option>
+        </select>
+
+        <select id="road">
+            <option>Highway</option>
+            <option>City</option>
+            <option>Rural</option>
+        </select>
+
+        <button onclick="predictAndShow()">Predict</button>
+
+        <h3 id="result"></h3>
+    </div>
+
+    <!-- MAP -->
+    <div id="map"></div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="/static/script.js"></script>
+
+</body>
+</html>

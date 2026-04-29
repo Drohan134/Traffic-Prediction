@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+}
+
+.main {
+    display: flex;
+    height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 300px;
+    background: #0f172a;
+    color: white;
+    padding: 20px;
+}
+
+.sidebar input, .sidebar select {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    background: #1e293b;
+    border: none;
+    color: white;
+    border-radius: 6px;
+}
+
+.sidebar button {
+    width: 100%;
+    padding: 12px;
+    background: #6366f1;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.sidebar button:hover {
+    background: #4f46e5;
+}
+
+/* Map */
+#map {
+    flex: 1;
+}
